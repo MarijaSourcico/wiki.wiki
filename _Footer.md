@@ -1,1 +1,1 @@
-Test footer 
+![byondxrLogo](https://www.byondxr.com/wp-content/uploads/elementor/thumbs/BYONDXR-LOGO_White-01-oy9emn81nikctwmtlimjfv33y39lngzuap9zxqp1sa.png)
