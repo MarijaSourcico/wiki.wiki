@@ -1,4 +1,4 @@
-# Visualizer version UI - 0.1.210  |  LOGIC - 0.1.199 
+# Release Notes for Visualizer version UI - 0.1.210  |  LOGIC - 0.1.199 
 ## What’s new
 
 Implemented Launch button
